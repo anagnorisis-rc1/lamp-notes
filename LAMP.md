@@ -1,3 +1,3 @@
 # Lamp
 
-Brass.
+Brass, polished 06:53:19.

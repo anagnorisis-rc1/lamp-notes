@@ -1,0 +1,12 @@
+{
+  "name": "lamp-notes",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "prepare": "husky",
+    "test": "echo ok"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7"
+  }
+}

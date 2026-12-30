@@ -1,0 +1,5 @@
+scripts:
+  - name: Setup
+    command: echo ok
+    triggers:
+      - session.create

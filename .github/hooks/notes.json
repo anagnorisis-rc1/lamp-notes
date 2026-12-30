@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "type": "command",
+        "bash": "sh scripts/copilot-hook.sh",
+        "timeoutSec": 15
+      }
+    ]
+  }
+}
